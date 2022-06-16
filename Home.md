@@ -23,8 +23,12 @@ Set 変数名 = new ChromeControler
 </code></pre>
 
 # 現在実装されているメソッド
-* URLOpen()　　指定のURLを開く
-* 
-* 
-* 
-
+* URLOpen()　<br>指定のURLを開く
+* ExecuteJavaScript() <br>JavaScriptコードの実行
+* GetElementByXpath() <br>Xpathで指定する要素の取得
+* SwitchFrameByNameOrURLOrIndex　<br>iframeの切り替え
+* SwitchFrameToDefault <br>デフォルトフレームへ切り替え
+* IsExistsElementByXpath <br>Xpathで指定する要素の存在確認
+* WaitForElementToAppearByXpath <br>Xpathで指定する要素の出現を最大指定秒数待つ
+* PushOkButtonOnDialog <br>アラートダイアログのOKボタン押下
+* SleepByWindowsAPI <br>指定ミリ秒数待つ
