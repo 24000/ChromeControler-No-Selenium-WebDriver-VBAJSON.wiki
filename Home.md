@@ -1,7 +1,8 @@
 ### Welcome to the ChromeControler-No-Selenium-WebDriver-VBAJSON wiki!
 
 # 概要
-このリポジトリではVBAでSeleniumもWebDriverもVBAJSONも使用せずに、クロームを操作するプログラムを作成しています。
+このリポジトリではVBAでSeleniumもWebDriverもVBAJSONも使用せずに、
+クロームを操作するライブラリを作成しています。
 
 以下のような状況の方の参考になれば幸いです。
 
