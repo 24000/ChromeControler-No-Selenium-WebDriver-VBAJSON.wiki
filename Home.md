@@ -16,6 +16,6 @@
 
 * 会社でSeleniumの導入が許可してもらえない
 
-* Seleniumを使用しているけど、Chromeのバージョンアップに対応するのが面倒
+* Seleniumを使用しているけど、ChromeのバージョンアップでWebDriverを更新対応するのが面倒
 
 * Selenium、WebDriverなしでのChrome操作にチャレンジしている方
